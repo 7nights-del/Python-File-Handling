@@ -1,0 +1,5 @@
+Hello, this is a sample text file.
+It contains multiple lines of text for processing.
+The quick brown fox jumps over the lazy dog.
+Python programming is fun and powerful.
+This is the fifth and final line of text.
